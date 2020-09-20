@@ -1,1 +1,0 @@
-public OnDialogPagesResponse(playerid, dialogid, response, listitem, inputtext[])
